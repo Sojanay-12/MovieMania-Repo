@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MovieMania</title>
+  <link rel="stylesheet" href="home.css" />
+  <script defer src="script2.js"></script>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <div class="nav">
+    <div class="nav__left">
+      <a href="index.html">
+        <img class="nav_logo" src="logo.jpg" alt="MovieMania Logo">
+      </a>
+    </div>
+    <div class="nav__center">
+      <input type="text" id="searchInput" placeholder="Search movies..." />
+      <button id="searchBtn">Search</button>
+    </div>
+    <div class="nav__right">
+      <a href="signin.html">
+        <img src="login.jpg" class="nav_avatar" alt="Login">
+      </a>
+    </div>
+  </div>
+
+  <!-- Banner -->
+  <header id="banner">
+    <div id="banner__contents">
+      <h1 id="banner__title"></h1>
+      <div id="banner__buttons">
+        <a href="mylist.html"><button id="banner__button">My List</button></a>
+      </div>
+      <p id="banner__description"></p>
+    </div>
+    <div id="banner__fadeBottom"></div>
+  </header>
+
+  <!-- Search Results -->
+  <div id="searchResultsContainer"></div>
+
+  <!-- Recently Viewed -->
+  <div id="recentlyViewedContainer"></div>
+
+  <!-- Movie Rows -->
+  <div id="headrow"></div>
+
+  <!-- Sign Out Button -->
+  <button onclick="window.location.href='frontpage.html'" class="signout-btn">Sign Out</button>
+
+  <script>
+    // Sticky Navigation
+    window.addEventListener("scroll", () => {
+      document.querySelector(".nav").classList.toggle("active", window.scrollY > 0);
+    });
+  </script>
+</body>
+
+</html>

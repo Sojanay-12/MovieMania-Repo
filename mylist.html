@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MovieMania - My List</title>
+  <link rel="stylesheet" href="home.css">
+  <script defer src="mylist.js"></script>
+</head>
+
+<body>
+  <!-- Navigation -->
+  <div class="nav">
+    <div class="nav__left">
+      <a href="index.html">
+        <img class="nav_logo" src="logo.jpg" alt="MovieMania Logo">
+      </a>
+    </div>
+    <div class="nav__right">
+      <a href="signin.html">
+        <img src="login.jpg" class="nav_avatar" alt="Login">
+      </a>
+    </div>
+  </div>
+
+  <div style="margin-top:120px;">
+    <h1 style="color:white; margin-left:20px;">My Movie List</h1>
+    <div id="mylistContainer"></div>
+  </div>
+
+  <!-- Sign Out Button -->
+  <button onclick="window.location.href='frontpage.html'" class="signout-btn">Sign Out</button>
+
+  <script>
+    // Sticky Navigation
+    window.addEventListener("scroll", () => {
+      document.querySelector(".nav").classList.toggle("active", window.scrollY > 0);
+    });
+  </script>
+</body>
+
+</html>
